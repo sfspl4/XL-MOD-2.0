@@ -1,2 +1,2 @@
 # XL-MOD-2.0
-this mod version has 6 objects,2 gas giants, and a moon with water and low gravity, 3.0 will have even more but in a specific way don't forget,enjoy.
+draye is my favorite one and fhos is cool too,kelp sounds like a plant,and nove sounds like fancy perfume,these planet names i made are so funny,NOW GO FUCKING PLAY.
